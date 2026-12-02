@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "generated_at": "2026-12-02",
-  "revision": 2,
+  "revision": 3,
   "platforms": [
     {
       "id": "runway",
@@ -135,22 +135,22 @@
           "name": "Plus",
           "monthly": 30.0,
           "annual": 25.0,
-          "units_per_month": null,
-          "verified": false
+          "units_per_month": 10000.0,
+          "verified": true
         },
         {
           "name": "Pro",
           "monthly": 90.0,
           "annual": 75.0,
-          "units_per_month": null,
-          "verified": false
+          "units_per_month": 40000.0,
+          "verified": true
         },
         {
           "name": "Ultra",
           "monthly": 300.0,
           "annual": 250.0,
-          "units_per_month": null,
-          "verified": false
+          "units_per_month": 150000.0,
+          "verified": true
         }
       ]
     },
@@ -206,23 +206,23 @@
         {
           "name": "Standard",
           "monthly": 14.99,
-          "annual": null,
+          "annual": 8.4,
           "units_per_month": 1000.0,
-          "verified": false
+          "verified": true
         },
         {
           "name": "Pro",
           "monthly": 54.99,
-          "annual": null,
+          "annual": 30.4,
           "units_per_month": 4500.0,
-          "verified": false
+          "verified": true
         },
         {
           "name": "Master",
           "monthly": 119.99,
-          "annual": null,
-          "units_per_month": 10000.0,
-          "verified": false
+          "annual": 71.2,
+          "units_per_month": 10500.0,
+          "verified": true
         }
       ]
     },
@@ -421,24 +421,31 @@
       "plans": [
         {
           "name": "Standard",
-          "monthly": null,
+          "monthly": 10.0,
           "annual": 8.0,
           "units_per_month": 1200.0,
-          "verified": false
+          "verified": true
         },
         {
           "name": "Pro",
-          "monthly": null,
+          "monthly": 30.0,
           "annual": 24.0,
           "units_per_month": 6000.0,
-          "verified": false
+          "verified": true
         },
         {
           "name": "Premium",
-          "monthly": null,
+          "monthly": 60.0,
           "annual": 48.0,
           "units_per_month": 15000.0,
-          "verified": false
+          "verified": true
+        },
+        {
+          "name": "Ultra",
+          "monthly": 249.0,
+          "annual": 149.0,
+          "units_per_month": 30000.0,
+          "verified": true
         }
       ]
     },
@@ -1168,10 +1175,10 @@
           "verified": true
         },
         {
-          "name": "AI Creator",
-          "monthly": 69.99,
-          "annual": 41.67,
-          "units_per_month": 80000.0,
+          "name": "AI Pro",
+          "monthly": 99.99,
+          "annual": 59.99,
+          "units_per_month": 120000.0,
           "verified": true
         }
       ]
@@ -1891,7 +1898,7 @@
           "name": "Pro",
           "monthly": 45.0,
           "annual": 22.08,
-          "units_per_month": 2500.0,
+          "units_per_month": 1500.0,
           "verified": true
         },
         {
@@ -1899,7 +1906,7 @@
           "monthly": 79.0,
           "annual": 38.75,
           "units_per_month": 15000.0,
-          "verified": true
+          "verified": false
         }
       ]
     },
@@ -2502,18 +2509,25 @@
           "verified": true
         },
         {
-          "name": "Pro 5x",
+          "name": "Pro 100",
           "monthly": 100.0,
           "annual": null,
           "units_per_month": null,
           "verified": true
         },
         {
-          "name": "Pro 20x",
+          "name": "Pro 200",
           "monthly": 200.0,
           "annual": null,
           "units_per_month": null,
           "verified": true
+        },
+        {
+          "name": "Pro 500",
+          "monthly": 500.0,
+          "annual": null,
+          "units_per_month": null,
+          "verified": false
         }
       ]
     },
@@ -3779,7 +3793,7 @@
         {
           "job": "video",
           "model": "Kling 3.0 · 720p",
-          "cost": 70.0,
+          "cost": 75.5,
           "verified": true,
           "unlimited_on": [],
           "relaxed": false
@@ -3787,7 +3801,7 @@
         {
           "job": "video_hq",
           "model": "Kling 3.0 · 1080p",
-          "cost": 90.0,
+          "cost": 101.0,
           "verified": true,
           "unlimited_on": [],
           "relaxed": false
