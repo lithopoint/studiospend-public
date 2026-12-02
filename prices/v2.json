@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "generated_at": "2026-12-02",
-  "revision": 1,
+  "revision": 2,
   "platforms": [
     {
       "id": "runway",
@@ -171,14 +171,14 @@
           "name": "Starter",
           "monthly": 10.0,
           "annual": 8.0,
-          "units_per_month": 900.0,
+          "units_per_month": 600.0,
           "verified": true
         },
         {
           "name": "Creator",
           "monthly": 35.0,
           "annual": 28.0,
-          "units_per_month": 3150.0,
+          "units_per_month": 2600.0,
           "verified": true
         },
         {
@@ -580,21 +580,21 @@
         {
           "name": "Starter",
           "monthly": 20.0,
-          "annual": 20.0,
+          "annual": 10.0,
           "units_per_month": 400.0,
           "verified": true
         },
         {
           "name": "Plus",
           "monthly": 60.0,
-          "annual": 50.0,
+          "annual": 24.0,
           "units_per_month": 2000.0,
           "verified": true
         },
         {
           "name": "Max",
           "monthly": 150.0,
-          "annual": 100.0,
+          "annual": 60.0,
           "units_per_month": 5000.0,
           "verified": true
         }
@@ -941,29 +941,29 @@
       "parent": null,
       "wallet_label": null,
       "unit": "credits",
-      "unit_note": "Creator's 20,000 credits ≈ 300 images or 14 videos (Melius's own estimate)",
+      "unit_note": "Creator's 20,000 credits ≈ 300 images or 15 videos (Melius's own estimate)",
       "pricing_url": "https://melius.com/pricing",
       "plans": [
         {
           "name": "Creator",
-          "monthly": 20.0,
-          "annual": 18.0,
+          "monthly": 18.0,
+          "annual": 17.0,
           "units_per_month": 20000.0,
-          "verified": false
+          "verified": true
         },
         {
           "name": "Growth",
-          "monthly": 50.0,
-          "annual": 45.0,
+          "monthly": 45.0,
+          "annual": 43.0,
           "units_per_month": 50000.0,
-          "verified": false
+          "verified": true
         },
         {
           "name": "Professional",
-          "monthly": 110.0,
-          "annual": 99.0,
+          "monthly": 99.0,
+          "annual": 93.0,
           "units_per_month": 110000.0,
-          "verified": false
+          "verified": true
         }
       ]
     },
@@ -1615,22 +1615,22 @@
       "plans": [
         {
           "name": "Starter",
-          "monthly": 6.0,
-          "annual": null,
+          "monthly": 8.0,
+          "annual": 6.0,
           "units_per_month": 3000.0,
           "verified": true
         },
         {
           "name": "Plus",
-          "monthly": 18.0,
-          "annual": null,
+          "monthly": 24.0,
+          "annual": 18.0,
           "units_per_month": 10000.0,
           "verified": true
         },
         {
           "name": "Member",
-          "monthly": 48.0,
-          "annual": null,
+          "monthly": 64.0,
+          "annual": 48.0,
           "units_per_month": 30000.0,
           "verified": true
         }
@@ -3010,7 +3010,7 @@
         {
           "job": "image",
           "model": "Nano Banana 2",
-          "cost": 8.0,
+          "cost": 7.0,
           "verified": true,
           "unlimited_on": [],
           "relaxed": false
