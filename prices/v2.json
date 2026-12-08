@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-02",
-  "revision": 3,
+  "generated_at": "2026-12-08",
+  "revision": 1,
   "platforms": [
     {
       "id": "runway",
@@ -13,7 +13,7 @@
       "parent": null,
       "wallet_label": null,
       "unit": "credits",
-      "unit_note": "Gen-4.5 ≈ 12 credits/sec · top-ups $10 per 1,000",
+      "unit_note": "Gen-4.5 ≈ 12 credits/sec · Kling 3.0 Pro 12 silent, 17 with sound · top-ups $10 per 1,000",
       "pricing_url": "https://runwayml.com/pricing",
       "plans": [
         {
@@ -85,7 +85,7 @@
       "parent": null,
       "wallet_label": null,
       "unit": "credits",
-      "unit_note": "≈ 1 credit per image, ≈ 20 per 720p video · Premier also sells 18K at $207 and 38K at $428 · API is a separate wallet",
+      "unit_note": "≈ 1 credit per image, ≈ 20 per 720p video · Premier also sells 18K at $207, 28K at $322 and 38K at $428 · API is a separate wallet",
       "pricing_url": "https://kling.ai/app/membership/membership-plan",
       "plans": [
         {
@@ -2299,7 +2299,7 @@
       "parent": "runway",
       "wallet_label": "API wallet",
       "unit": "USD",
-      "unit_note": "API credits, 1 credit = $0.01 · Gen-4 Turbo 5 credits/sec · Gen-4.5 12 credits/sec",
+      "unit_note": "API credits, 1 credit = $0.01 · Gen-4 Turbo 5 credits/sec · Gen-4.5 12 · Kling 3.0 Pro 12 silent, 17 with sound",
       "pricing_url": "https://docs.dev.runwayml.com/guides/pricing/",
       "plans": []
     },
@@ -3597,8 +3597,8 @@
         },
         {
           "job": "video_hq",
-          "model": "Kling 3.0 Pro (API)",
-          "cost": 0.6,
+          "model": "Kling 3.0 Pro · with sound (API)",
+          "cost": 0.85,
           "verified": true,
           "unlimited_on": [],
           "relaxed": false
