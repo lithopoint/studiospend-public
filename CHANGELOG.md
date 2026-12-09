@@ -2,6 +2,34 @@
 
 What changed in StudioSpend, in plain language, newest first. Each release's section is also its release notes on GitHub. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: `MAJOR.MINOR.PATCH`.
 
+## [1.0.3] - 2026-12-09
+
+### Added
+- **Manage your subscription from inside StudioSpend.** Settings → License has a new **Manage subscription** link. It opens your billing page in your browser: sign in with the email you paid with and Paddle sends you a link. There you can cancel, update your card or download invoices, without finding a receipt email. The app sends nothing about your license.
+- **Sign in to all.** When several platforms have signed you out, one button takes you through signing in to each of them in turn.
+- **A heads-up before a platform signs you out.** A few days before a platform usually ends your sign-in, its row in Accounts says so and offers **Sign in now**, and your Mac gets one alert. Signing in early restarts the platform's clock, so its balance never stops updating.
+
+### Changed
+- **Adding a platform is easy to find.** Accounts has an **Add a platform** button at the top, and Spend has the same button just under your monthly total, in place of its small *Add* link. After you save, StudioSpend says what it added and shows you the new row. Pick a platform with its own sign-in, or a pay-as-you-go wallet, and you go straight to connecting it; a plan that needs an API key offers that at the top of its form. Once connected, StudioSpend adds the plan it reports when it recognises it, or shows you the form with the live balance to finish. **Type it in instead** skips connecting. A platform already on your list that isn’t connected offers sign-in at the top too, and so does one whose sign-in has expired or whose key was refused, instead of showing its old figures as live.
+- **You can edit or remove a platform from Accounts.** Each platform under *Entered by you* has an **Edit or remove** button; **Remove** (which was called Delete) is at the bottom of the form, with Undo. Disconnecting a platform only stops reading its balance; this is how you take it off your list.
+- **You can't add a platform twice by accident.** The Add a platform list marks what's already on your list, and choosing one opens your entry. If you really have two plans there, you can still add the second. The box showing your connected balance now says what's left, as Accounts does.
+- **Make says what each plan has and what it can still make.** Under *Paid plans*, each row now gives the platform's own figure and about how many of its main job that covers ("62,044 credits · ≈ 62 min of voice · rolls over"). The line about unused credits at the top now fits the plan it describes, instead of always saying they roll over.
+- **A platform signing you out no longer looks like an error.** Each platform ends sign-ins on its own schedule (Black Forest Labs about every week, VEED and Recraft about every 2 weeks, Runway and Runware about once a month). Accounts now lists these under "Signed out", keeps the last balance visible but dimmed, and has one Sign in button instead of a warning. When you first connect one of these platforms, StudioSpend tells you how often it will ask.
+- Black Forest Labs now reads "Signed out" when its sign-in ends, instead of "Not updating".
+- A platform that doesn’t share usage on your plan now sits with your live accounts instead of under "Needs you".
+- The "signed you out" alert is sent once per sign-in instead of once a day while it stays signed out.
+
+### Fixed
+- **Restarting a cancelled plan no longer records old charges.** If its next charge date has passed, the date is cleared for you to set again, instead of a payment being added for every month since.
+- **Pollo AI balances update again.** Pollo renamed the way its sign-in reports your credits, and StudioSpend now reads the new one. You don’t need to sign in again.
+- **Renewal dates no longer slip after a short month.** A plan billed on the 31st now shows 28 February and then 31 March, instead of staying on the 28th. The same goes for yearly plans on 29 February, statement imports and dates learned from your balance. When your next charge is the last day of a short month, such as 30 April, adding or editing the plan asks which day you usually pay.
+- **Statement import gets yearly and pay-as-you-go plans right.** A plan you already entered keeps its own billing cycle, so one charge on a yearly plan no longer sets a renewal a month later. An add-on between two yearly charges no longer turns the plan monthly, and the plan's price is the amount that repeats, not a one-off add-on, unless a new amount arrives on your billing day (a price change). One charge for a whole year is read as a yearly plan. Amounts written with a decimal comma (12,99) are no longer read a hundred times too high. Top-ups for pay-as-you-go platforms such as OpenRouter are recorded as top-ups on a balance, with no renewal date. A charge on your statement now replaces a renewal date StudioSpend only guessed from your balance.
+- **No more double renewals after a statement import.** When a plan renews, a charge you already imported for it (the same amount within 3 days) counts as that renewal instead of a second one being added.
+- **A top-up no longer hides a renewal.** A top-up the same size as your plan's price, close to the renewal date, used to count as that month's payment.
+- **Signing in while adding a platform no longer adds it twice.** If you sign in from a form you have open, nothing is added behind your back: the plan is added once, when you press Save.
+- **Statement import with two plans on one platform.** Each charge goes to the plan with that price, and you can pick another plan for it before adding.
+- **Yearly plans no longer get a guessed renewal date.** Many yearly plans refill credits every month, so a refill can't say when the year renews; StudioSpend now leaves the date for you to enter (or for a statement import to fill).
+
 ## [1.0.2] - 2026-11-15
 
 ### Added
