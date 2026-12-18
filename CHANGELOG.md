@@ -2,6 +2,39 @@
 
 What changed in StudioSpend, in plain language, newest first. Each release's section is also its release notes on GitHub. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: `MAJOR.MINOR.PATCH`.
 
+## [1.0.4] - 2026-12-16
+
+### Changed
+- **The free trial is checked with our license server.** While you're on the free trial, StudioSpend sends our license service a scrambled code made from your computer's hardware ID, about twice a day. It can't be turned back into the ID and is used only to remember when your trial started on this computer. It carries nothing about your plans or spend. If the check can't get through for 3 days while the rest of the internet works (for example a firewall or VPN blocking license.studiospend.com), live balances, alerts and the Make tab pause until it can, and Settings → License says what to allow. The trial's days keep counting meanwhile. A license is never affected. The privacy page (studiospend.com/privacy) lists it with everything else that leaves your computer.
+- Deleting StudioSpend's data folder or its saved trial date no longer starts a new trial, and neither does exporting your data, wiping the app and importing it again. This protection starts once 1.0.4 has checked in during a trial.
+- **Statement import asks when a payment could be the renewal.** If a line could be your plan's renewal or a separate purchase, the import says which payment it would replace and lets you choose Renewal or Top-up. This includes prorated charges labeled as subscriptions or renewals.
+- Statement import turns down a file that shows another currency (a currency column or a €, £ or ¥ amount) instead of reading it as dollars, whatever the currency column is called.
+
+### Fixed
+- **A plan you switch to on a platform no longer keeps the old plan's price.** When a connected platform reports a different plan than you entered (say ElevenLabs Starter to Creator), its row in Accounts now says Spend still has the old plan and offers **Update**, instead of showing the old price as current. Updating sets the new plan's regular price and, for a monthly plan, moves the next renewal to the day the platform resets your credits. It also asks what you were charged for the switch today: a first-month deal or a prorated charge is saved as a one-off payment, so the plan keeps its regular price.
+- **A wrong date from our server can no longer expire a license.** One price-table download dated far in the future could make a paid license look expired (since 1.0.3). The app now needs a second, consistent answer before it believes a date that far off, and repairs one saved earlier.
+- **A renewal paid a day or two early is no longer also counted as still due** on Spend or in the budget alert.
+- **An update that was interrupted can't stop the app opening.** If an older version stopped part way through updating your ledger, StudioSpend now finishes the missing steps instead of failing at startup.
+- **Sign in to all no longer skips a platform.** If a sign-in you had closed finished while Sign in to all was running, it used to jump past the platform you were on.
+- Reopening a platform sign-in keeps “Type it in instead” available even if the earlier sign-in finishes.
+- **No false "signed out" alert after signing in again.** If you signed in again while StudioSpend was checking your platforms, an old "sign-in expired" answer could be filed under your new sign-in, and the real alert later went unsent.
+- **Adding a pay-as-you-go wallet can't make a second one.** If StudioSpend added a connected API wallet by itself while its form was open, saving the form now updates that wallet instead of adding another.
+- **Statement import: yearly receipts stay yearly when the price changes.** Two receipts a year apart at different prices used to make a monthly plan at the newer price.
+- **Statement import: a new price on a renewal date is counted once.** A charge at a new price on the day StudioSpend already recorded the renewal now replaces that renewal instead of being added beside it.
+- If StudioSpend records a renewal while its statement is open, import asks you to review the new payment before saving a receipt that would cover it.
+- **Statement import: a top-up near a renewal no longer counts as the renewal,** and a small add-on no longer sets a renewal date for a plan that has none.
+- **Statement import: importing the same statement again adds nothing twice,** including payments an earlier version saved as a different kind.
+- **Statement import: a yearly plan stays yearly** when you made a small purchase between its two yearly payments.
+- **Statement import: a renewal that posts a day or two early is counted once.**
+- **Statement import: a payment a few days from one already imported is no longer hidden.** It used to be greyed out as already recorded, even when it was a second purchase. It's now shown unticked, with the payment it looks like, so you can add it.
+- **Statement import: a year of monthly payments at different amounts stays a monthly plan,** even when the first and last month cost the same.
+- **Statement import: a plan first created from a credit purchase gets its price and renewal date** from the subscription payments in a later statement.
+- Statement import reads a file whose currency column comes before its amount column.
+- **Statement import: charges a few days apart are all matched.** Two charges already recorded and two statement lines a few days later no longer leave a third, duplicate charge.
+- **Statement import: a dollar charge never lands on a plan in another currency,** and a charge in another currency no longer hides a dollar one as a duplicate.
+- A platform and its API wallet with a real problem now show under *Needs you*, even if one of the two is also signed out. When every signed-out platform is there, you can use *Sign in to all* in that section.
+- A message at the bottom of the window that replaces another now stays its full 6 seconds.
+
 ## [1.0.3] - 2026-12-09
 
 ### Added
